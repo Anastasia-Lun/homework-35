@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Webpack Homework</title>
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <div class="container header__inner">
+          <div class="logo">HW-34</div>
+          <nav class="nav">
+            <a class="nav__link" href="#features">Можливості</a>
+            <a class="nav__link" href="#gallery">Галерея</a>
+            <a class="nav__link" href="#stats">Статистика</a>
+          </nav>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="container hero__grid">
+            <div class="hero__content">
+              <h1 class="hero__title">Webpack збирає ваш проєкт</h1>
+              <p class="hero__text">
+                У цій роботі показано використання збірки Webpack для
+                підключення стилів, зображень та локальних шрифтів у проєкті.
+              </p>
+
+              <div class="hero__actions">
+                <button class="btn" id="shuffleBtn">Перемішати картки</button>
+                <button class="btn btn--ghost" id="themeBtn">
+                  Змінити тему
+                </button>
+              </div>
+
+              <div class="badges">
+                <span class="badge">CSS</span>
+                <span class="badge">Зображення</span>
+                <span class="badge">Шрифти</span>
+                <span class="badge">Webpack</span>
+              </div>
+            </div>
+
+            <div class="hero__media">
+              <img class="hero__img" id="heroImg" alt="Hero image" />
+              <p class="hero__hint">Зображення підвантажується з проєкту</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="features">
+          <div class="container">
+            <h2 class="section__title">Що зроблено в ДЗ</h2>
+
+            <div class="grid">
+              <article class="card">
+                <h3 class="card__title">1) Хешування файлів</h3>
+                <p class="card__text">
+                  Під час збірки файли автоматично оновлюються та не
+                  конфліктують зі старими версіями.
+                </p>
+              </article>
+
+              <article class="card">
+                <h3 class="card__title">2) Локальні шрифти</h3>
+                <p class="card__text">
+                  Шрифт лежить у src/assets/fonts і збирається Webpack.
+                </p>
+              </article>
+
+              <article class="card">
+                <h3 class="card__title">3) Робота з зображеннями</h3>
+                <p class="card__text">
+                  Зображення підключені до проєкту та коректно відображаються
+                  після збірки.
+                </p>
+              </article>
+
+              <article class="card">
+                <h3 class="card__title">4) CSS інтеграція</h3>
+                <p class="card__text">
+                  Стилі підключені до проєкту через основний JavaScript файл.
+                </p>
+              </article>
+
+              <article class="card">
+                <h3 class="card__title">5) Оптимізація бібліотек</h3>
+                <p class="card__text">
+                  Стилі підключені до проєкту через основний JavaScript файл.
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section--muted" id="gallery">
+          <div class="container">
+            <h2 class="section__title">Галерея</h2>
+            <p class="section__subtitle">
+              Тут демонструється робота зображень (assets/images).
+            </p>
+
+            <div class="gallery">
+              <img class="gallery__img" id="cardImg1" alt="Card 1" />
+              <img class="gallery__img" id="cardImg2" alt="Card 2" />
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="stats">
+          <div class="container">
+            <h2 class="section__title">Статистика</h2>
+            <div class="stats">
+              <div class="stats__box">
+                <div class="stats__label">Кількість карток</div>
+                <div class="stats__value" id="cardsCount">0</div>
+              </div>
+              <div class="stats__box">
+                <div class="stats__label">Поточна тема</div>
+                <div class="stats__value" id="themeValue">light</div>
+              </div>
+              <div class="stats__box">
+                <div class="stats__label">Збірка</div>
+                <div class="stats__value">Webpack</div>
+              </div>
+            </div>
+
+            <div class="cards" id="cards"></div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="container footer__inner">
+          <span>Homework 34 · Webpack</span>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
